@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "u3zdLZVET7Q=",
+  "dgSpecHash": "ipKImquJRmM=",
   "success": true,
   "projectFilePath": "/home/cuan/Dokumente/Study/backendTest/backendTest.csproj",
   "expectedPackageFiles": [
@@ -44,5 +44,18 @@
     "/home/cuan/.nuget/packages/system.composition.typedparts/7.0.0/system.composition.typedparts.7.0.0.nupkg.sha512",
     "/home/cuan/.nuget/packages/system.identitymodel.tokens.jwt/8.19.2/system.identitymodel.tokens.jwt.8.19.2.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'MySqlConnector' 2.4.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-473q-m89c-ghf8",
+      "projectPath": "/home/cuan/Dokumente/Study/backendTest/backendTest.csproj",
+      "warningLevel": 1,
+      "filePath": "/home/cuan/Dokumente/Study/backendTest/backendTest.csproj",
+      "libraryId": "MySqlConnector",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }
