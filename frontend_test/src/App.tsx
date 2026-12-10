@@ -25,7 +25,7 @@ function App() {
         });
 
         if(response.ok){
-          // { isAuthenticated: true, activeProfile: ... | null }
+          // { isAuthenticated: true, activePofile: ... | nul´l }
           const daten = await response.json();
           setIsLoggedIn(true);
           setAktivesProfil(daten.activeProfile);
